@@ -1,0 +1,1 @@
+This is a beginner-friendly C program to manage employee details like name, ID, and role. You can easily add new employees, view the list, search by ID, or delete records — all through a simple menu. Great for learning how to use structures and basic logic in C.
